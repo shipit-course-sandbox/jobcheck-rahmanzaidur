@@ -1,0 +1,2 @@
+# Exact versions keep CI results reproducible.
+pytest==9.2.0
