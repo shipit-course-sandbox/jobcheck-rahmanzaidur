@@ -1,0 +1,19 @@
+# All model settings live here. Change values here, not in the code.
+
+data:
+  path: data/jobs_sample.csv
+  text_fields: [title, company_profile, description, requirements, benefits]
+  label: fraudulent
+  test_size: 0.25   # share of rows held out for evaluation
+  seed: 42          # fixed so every run gives the same split and model
+
+model:
+  C: 0.5                  # inverse regularization strength: smaller = simpler model
+  max_features: 5000     # size of the TF-IDF vocabulary
+  ngram_max: 2            # 1 = single words, 2 = single words + word pairs
+  class_weight: null  # give the rare fraudulent class equal importance (null = off)
+  max_iter: 2000
+
+report:
+  title: JobCheck model report
+  decimals: 3
