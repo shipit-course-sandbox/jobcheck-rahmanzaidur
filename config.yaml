@@ -9,7 +9,7 @@ data:
 
 model:
   C: 0.5                  # inverse regularization strength: smaller = simpler model
-  max_features: 5000     # size of the TF-IDF vocabulary
+  max_features: 10000     # size of the TF-IDF vocabulary
   ngram_max: 2            # 1 = single words, 2 = single words + word pairs
   class_weight: balanced  # give the rare fraudulent class equal importance (null = off)
   max_iter: 2000
